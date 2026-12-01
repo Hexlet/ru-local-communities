@@ -62,18 +62,24 @@
     * [Coffee&Code Mobile | Baku](https://t.me/+0Ciq5dHc9sYwMzMy): Чат мобильных разработчиков Баку.
 * Бали
     * [Coffee&Code iOS | Bali](https://t.me/+3fj3XJlO4hE1MWEy): Чат iOS-разработчиков Бали.
+    * [Unicorn Embassy | Bali (telegram)](https://t.me/unicornembassy_bali): Чат фаундеров, продактов и разработчиков Бали. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
+* Бангкок
+    * [Unicorn Embassy | Bangkok (telegram)](https://t.me/unicornembassy_bangkok): Чат фаундеров, продактов и разработчиков Бангкока. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Барнаул
     * [Barnaul Digital community](https://vk.com/digicombarnaul) — первое профессиональное сообщество специалистов и управленцев, неравнодушных к digital и IT в целом. Чаты в Telegram: [Основной](https://t.me/dmcbarnaul), [Чат разработчиков](https://t.me/devbarnaul), [PM чат](https://t.me/pmbrn), [Чат дизайнеров](https://t.me/designbrn), [GameDev чат](https://t.me/brn_gamedev).
     * [Coffee&Code iOS | Barnaul](https://t.me/+bzj91rPqBjFkZmFi): Чат iOS-разработчиков Барнаула.
 * Барселона
     * [Coffee&Code iOS | Barcelona](https://t.me/coffeeCodeBarcelona): Чат iOS-разработчиков Барселоны.
+    * [Unicorn Embassy | Barcelona (telegram)](https://t.me/unicornembassy_barcelona): Чат фаундеров, продактов и разработчиков Барселоны.
 * Батуми
     * [Coffee&Code iOS | Batumi](https://t.me/coffe_code_batumi): Чат iOS-разработчиков Батуми.
+    * [Unicorn Embassy | Batumi (telegram)](https://t.me/unicornembassy_batumi): Чат фаундеров, продактов и разработчиков Батуми. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Белгород
     * [Belgorod Frontend](https://t.me/belgorod_frontend): Сообщество фронтендеров, проводим встречи, общаемся.
     * [Белгородский IT-Кластер](https://vk.com/belitcluster): IT-кластер Белгородской области - это коммуникационная площадка для участников IT-сообщества и всех, кто заинтересован сферой информационных технологий. Здесь мы рассказываем обо всех новостях, событиях и возможностях региональной IT-отрасли.
 * Белград
     * [Coffee&Code Mobile | Belgrade](https://t.me/coffeecodeBelgrade): Чат мобильных разработчиков Белграда.
+    * [Unicorn Embassy | Belgrade (telegram)](https://t.me/unicornembassy_belgrade): Чат фаундеров, продактов и разработчиков Белграда. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Бильбао
     * [Coffee&Code Mobile | Bilbao](https://t.me/+-a7Ybmrn81o4MDli): Чат мобильных разработчиков Бильбао.
 * Бишкек
@@ -87,6 +93,9 @@
     * [Coffee&Code iOS | Buenos Aires](https://t.me/+tQiXOKvMy2lmOTcy): Чат iOS-разработчиков Буэнос-Айреса.
 * Валенсия
     * [Coffee&Code iOS | Valencia](https://t.me/+kyLEvSf4wG81Mzcy): Чат iOS-разработчиков Валенсии.
+    * [Unicorn Embassy | Valencia (telegram)](https://t.me/unicornembassy_spain): Чат фаундеров, продактов и разработчиков Валенсии. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
+* Варшава
+    * [Unicorn Embassy | Warsaw (telegram)](https://t.me/unicornembassy_warsaw): Чат фаундеров, продактов и разработчиков Варшавы.
 * Вильнюс
     * [Coffee&Code iOS | Vilnius](https://t.me/+axa6EALpUeY4NjIy): Чат iOS-разработчиков Вильнюса.
 * Владивосток
@@ -105,10 +114,13 @@
     * [Глубокий Рефакторинг (facebook)](https://www.facebook.com/groups/deeprefactoring/), [(telegram)](https://t.me/deeprefactoring): Открытый клуб разработчиков и профессионалов IT-индустрии Воронежа. Мы регулярно проводим встречи в неформальной обстановке, на которых любой желающий может сделать доклад.
     * [BeerJS Voronezh](https://github.com/beerjs/voronezh): Пабные JavaScript посиделки с докладами и опциональным пивом.
     * [PHP_VRN](https://github.com/phpvrn): Общение PHP (и около того) разработчиков из Воронежа ([чат](https://t.me/php_vrn), [сайт](https://phpvrn.github.io)).
+* Вьетнам
+    * [Unicorn Embassy | Vietnam (telegram)](https://t.me/unicornembassy_vietnam): Чат фаундеров, продактов и разработчиков Вьетнама.
 * Гомель
     * [Coffee&Code iOS | Gomel](https://t.me/+S683vskmRItkZTIy): Чат iOS-разработчиков Гомеля.
 * Дубай
     * [Coffee&Code Mobile | Dubai](https://t.me/+upBod70P6SI2NDIy): Чат мобильных разработчиков Дубая.
+    * [Unicorn Embassy | Dubai (telegram)](https://t.me/unicornembassy_dubai): Чат фаундеров, продактов и разработчиков Дубая. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Екатеринбург
     * [java.ural.Meetup (vk)](https://vk.com/java.ural.meetup): Сообщество Java-разработчиков Екатеринбурга. Мы хотим обсуждать актуальные задачи в Java-разработке и смежных областях: никаких умирающих технологий и страшных монолитных систем. Организатор: СКБ-Контур.
     * [Конференция разработчиков DUMP-2019 (vk)](https://vk.com/dumpconf): Уральская IT-конференция DUMP (Development, Usability, Management, Practice). Доклады идут в 8 секциях: Backend, Frontend, Mobile, Тестирование и QA, Devops, Design, Science и Management.
@@ -118,6 +130,7 @@
     * [IT EKB (telegram)](https://t.me/IT_EKB): Чат айтишников Екатеринбурга и окрестностей.
 * Ереван
     * [Coffee&Code Mobile | Yerevan](https://t.me/+4fKMNFv68WQ0YTM6): Чат мобильных разработчиков Еревана.
+    * [Unicorn Embassy | Yerevan (telegram)](https://t.me/unicornembassy_yerevan): Чат фаундеров, продактов и разработчиков Еревана. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Запорожье
     * [Zengineers (vk)](https://vk.com/zengineers): Встречи с докладами и практикой по программированию. Общение в Slack.
 * Иваново
@@ -125,6 +138,8 @@
 * Ижевск
     * [BeerPHP Izhevsk](https://t.me/beerphp_izhevsk): PHP сообщество в Ижевске.
     * [Coffee&Code iOS | Izhevsk](https://t.me/+SktQOtWvH21lMmVi): Чат iOS-разработчиков Ижевска.
+* Индия
+    * [Unicorn Embassy | India (telegram)](https://t.me/unicornembassy_india): Чат фаундеров, продактов и разработчиков Индии.
 * Иркутск
     * [BaikalDev.Club (facebook)](https://www.facebook.com/BaikalDev.Club/): IT-сообщество Иркутска, организация докладов, хакатонов.
     * [IrkPHP](https://t.me/irkphp): Сообщество PHP-разработчиков.
@@ -364,6 +379,7 @@
     * [Coffee&Code Mobile | Sochi](https://t.me/+7c67lIPcIGk4ZTVi): Чат мобильных разработчиков Сочи.
 * Стамбул
     * [Coffee&Code Mobile | Istanbul](https://t.me/+bEB1_C_xMz02Y2Zi): Чат мобильных разработчиков Стамбула.
+    * [Unicorn Embassy | Istanbul (telegram)](https://t.me/unicornembassy_istanbul): Чат фаундеров, продактов и разработчиков Стамбула. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Сыктывкар
     * [It_Komi](https://t.me/it_Komi): Telegram группа IT специалистов Республики Коми. Объединяемся и общаемся.
 * Таганрог
@@ -375,6 +391,7 @@
 * Тбилиси
     * [Coffee&Code Mobile | Tbilisi](https://t.me/+-a7Ybmrn81o4MDli): Чат мобильных разработчиков Тбилиси.
     * [Tbilisi JS](https://t.me/tbilisi_js): Профессиональное сообщество JS в Тбилиси.
+    * [Unicorn Embassy | Tbilisi (telegram)](https://t.me/unicornembassy_georgia): Чат фаундеров, продактов и разработчиков Тбилиси. Бесплатные встречи: доклады, питчи стартапов, потом ужин или бар.
 * Тверь
     * [tverio (site)](http://tver.io): Тверское ИТ сообщество. Основное общение в slack. Периодические митапы и просто посиделки. Лекции в местных вузах на технических и математических факультетах.
 * Тель-Авив
