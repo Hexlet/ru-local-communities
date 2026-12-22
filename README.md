@@ -463,3 +463,4 @@
     * [C++ Armenia (Telegram)](https://t.me/cpparm): Сообщество плюсовых программистов Армении.
     * [Coffee&Code (Telegram)](https://t.me/coffeecode): Анонсы встреч IT-специалистов в разных городах и онлайн. [Городские чаты (GitHub)](https://github.com/CoffeeCodeTeam/city-chats).
     * [Общий чат Coffee&Code (Telegram)](https://t.me/ChatCoffeeCode): Здесь участники из разных городов знакомятся и обсуждают работу в IT.
+    * [Чат Дэна Охлопкова (Telegram)](https://t.me/ohld_chat): Русскоязычный чат разработчиков, которые работают с ИИ-агентами: Claude Code, Codex, MCP, скиллы. Вход по заявке.
